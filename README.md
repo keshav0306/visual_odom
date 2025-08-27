@@ -1,2 +1,5 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-24ddc0f5d75046c5622901739e7c5dd533143b0c8e959d652212380cedb1ea36.svg)](https://classroom.github.com/a/8YstUiHk)
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-718a45dd9cf7e7f842a935f5ebbe5719a5e09af4491e668f4dbf3b35d5cca122.svg)](https://classroom.github.com/online_ide?assignment_repo_id=12724303&assignment_repo_type=AssignmentRepo)
+## Visual Odometry pipeline
+
+#### By estimating essential matrices with RANSAC, decomposing relative pose (rotation & translation), scaling translations, and concatenating transformations to recover full camera trajectory.
+
+The code is contained in A3_Q1Q2.ipynb
